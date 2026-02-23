@@ -6,7 +6,7 @@ function App() {
    <div className='holder'>
     <div className='boxHolder'>
       <div className='leftBox'>
-        <img src="" alt="" />
+      
       </div>
       <div className='rightBox'>
 
